@@ -198,4 +198,4 @@ GRANT and REVOKE.
 *(Answers: 1. DDL. 2. DML. 3. TRUNCATE, or DELETE without WHERE.)*
 
 ---
-⬅️ Previous: [04 · SQL Data Types](../01-sql-foundations/04-sql-data-types.md) · ➡️ Next: *06 · DDL in depth (coming next)*
+⬅️ Previous: [04 · SQL Data Types](../01-sql-foundations/04-sql-data-types.md) · ➡️ Next: [06 · DDL: CREATE, ALTER, DROP, TRUNCATE](./06-ddl-create-alter-drop-truncate.md)
