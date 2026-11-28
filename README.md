@@ -34,14 +34,14 @@ The goal is to build a strong foundation in SQL for software engineering, backen
 - [ER Diagrams](./01-sql-foundations/03-tables-rows-columns-keys.md)
 
 ### 🔵 CRUD Operations
-- CREATE
+- [CREATE](./02-sql-commands/06-ddl-create-alter-drop-truncate.md)
 - INSERT
 - SELECT
 - UPDATE
 - DELETE
-- DROP
-- ALTER
-- TRUNCATE
+- [DROP](./02-sql-commands/06-ddl-create-alter-drop-truncate.md)
+- [ALTER](./02-sql-commands/06-ddl-create-alter-drop-truncate.md)
+- [TRUNCATE](./02-sql-commands/06-ddl-create-alter-drop-truncate.md)
 
 ### 🟣 Filtering Data
 - WHERE
@@ -117,6 +117,9 @@ sql-notes/
 │   └── images/
 └── 02-sql-commands/
     ├── 05-sql-command-categories.md
+    ├── 06-ddl-create-alter-drop-truncate.md
+    ├── practice/
+    │   └── 06-ddl-practice.sql
     └── images/
 ```
 
